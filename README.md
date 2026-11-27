@@ -1,5 +1,9 @@
 # Gobble Dash — A Turkey Escape Game
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/JasonShenn/turkey-escape-run/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/JasonShenn/turkey-escape-run/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 A turkey escapes becoming Thanksgiving dinner. The night before the feast, Gobble the
 turkey slips out of the coop and runs for the woods — through the farmyard, the garden,
 and the kitchen back door — while the farmer gives chase, the oven breathes heat, and
